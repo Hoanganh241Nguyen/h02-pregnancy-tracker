@@ -194,7 +194,7 @@ Tuỳ chọn sau khi ra mắt:
    - ghi chú dùng thử;
    - chân trang có câu "Gia hạn tự động, hủy trong Google Play";
    - nút **Khôi phục**;
-   - liên kết **Điều khoản / Quyền riêng tư** (`kLegalBaseUrl`, hiện là placeholder `https://mamajourney.example.com`; cần đổi thành tên miền thật nơi đăng `docs/*.html`);
+   - liên kết **Điều khoản / Quyền riêng tư** (`kLegalBaseUrl` trong `lib/legal_links.dart` = `https://hoanganh241nguyen.github.io/h02-pregnancy-tracker`, GitHub Pages từ nhánh `gh-pages`);
    - "Tiếp tục dùng miễn phí".
 6. **Hiệu ứng:**
    - các phần lần lượt hiện lên (fade + rise, 950 ms);
@@ -270,7 +270,7 @@ Tuỳ chọn sau khi ra mắt:
 - [ ] Gắn khoá Plus vào các tính năng theo mục 5.6, kèm xem trước giao diện.
 - [ ] Xây PDF báo cáo sức khoẻ và xuất CSV cân nặng (đang được quảng bá là quyền lợi Plus).
 - [ ] Nạp đầy đủ font icon của từng theme trong `test/qa_fixture.dart`. Hiện fixture chung chỉ nạp bộ mặc định, nên `preview_paywall.dart` tự nạp thêm.
-- [ ] Đổi `kLegalBaseUrl` (`lib/legal_links.dart`, dùng chung cho Cài đặt và paywall) sang tên miền thật.
+- [ ] Bật GitHub Pages (nhánh `gh-pages`) và điền thông tin liên hệ còn trống trong 2 trang pháp lý.
 
 ## Strings to translate
 

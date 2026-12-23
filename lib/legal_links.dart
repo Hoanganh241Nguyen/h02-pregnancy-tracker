@@ -3,10 +3,11 @@ import 'package:url_launcher/url_launcher.dart';
 import 'state.dart';
 
 /// Where the hosted copies of docs/privacy-policy.html and
-/// docs/terms-of-service.html live (e.g. GitHub Pages or Firebase Hosting).
-/// PLACEHOLDER: replace with the real site before release; the same privacy
+/// docs/terms-of-service.html live (GitHub Pages).
+/// Served by GitHub Pages from the gh-pages branch. The same privacy
 /// URL must be entered in Play Console › App content › Privacy policy.
-const kLegalBaseUrl = 'https://mamajourney.example.com';
+const kLegalBaseUrl =
+    'https://hoanganh241nguyen.github.io/h02-pregnancy-tracker';
 Uri get termsUrl => Uri.parse('$kLegalBaseUrl/terms-of-service.html');
 Uri get privacyUrl => Uri.parse('$kLegalBaseUrl/privacy-policy.html');
 
