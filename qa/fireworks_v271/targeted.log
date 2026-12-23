@@ -1,0 +1,8 @@
+00:00 +0: loading /workspace/scratch/3bf329a93292/mama_journey/test/due_date_fireworks_test.dart
+00:00 +0: /workspace/scratch/3bf329a93292/mama_journey/test/due_date_fireworks_test.dart: fireworks advance then settle without repeating
+00:00 +1: /workspace/scratch/3bf329a93292/mama_journey/test/due_date_fireworks_test.dart: reduced motion displays static decoration and can stop in flight
+00:00 +2: /workspace/scratch/3bf329a93292/mama_journey/test/due_date_fireworks_test.dart: due-date sheet can be closed while fireworks still play
+00:01 +3: /workspace/scratch/3bf329a93292/mama_journey/test/preview_due_date_fireworks.dart: (setUpAll)
+00:01 +3: /workspace/scratch/3bf329a93292/mama_journey/test/preview_due_date_fireworks.dart: capture actual milestone with fireworks from Flutter frames
+00:07 +4: /workspace/scratch/3bf329a93292/mama_journey/test/preview_due_date_fireworks.dart: (tearDownAll)
+00:07 +4: All tests passed!

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+: system splash for the lavender (default) palette. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:windowSplashScreenBackground">@color/launch_pastel</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+    <!-- Palette splash themes; picked at runtime with setSplashScreenTheme (API 33+). -->
+    <style name="LaunchTheme.forest" parent="LaunchTheme">
+        <item name="android:windowSplashScreenBackground">@color/launch_forest</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon_forest</item>
+    </style>
+    <style name="LaunchTheme.terracotta" parent="LaunchTheme">
+        <item name="android:windowSplashScreenBackground">@color/launch_terracotta</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon_terracotta</item>
+    </style>
+    <style name="LaunchTheme.tide" parent="LaunchTheme">
+        <item name="android:windowSplashScreenBackground">@color/launch_tide</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon_tide</item>
+    </style>
+    <style name="LaunchTheme.washi" parent="LaunchTheme">
+        <item name="android:windowSplashScreenBackground">@color/launch_washi</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon_washi</item>
+    </style>
+</resources>

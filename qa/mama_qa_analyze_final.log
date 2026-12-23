@@ -1,0 +1,97 @@
+Analyzing mama_journey...                                       
+
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:113:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:116:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:119:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:122:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:126:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:129:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:132:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:135:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:138:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:142:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:146:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:149:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:152:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:155:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:158:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/main.dart:66:9 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/calendar.dart:203:51 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/screens/calendar.dart:500:31 • curly_braces_in_flow_control_structures
+   info • Use interpolation to compose strings and values • lib/screens/calendar.dart:546:18 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/calendar.dart:546:34 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:163:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:202:27 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/care.dart:204:51 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:807:37 • curly_braces_in_flow_control_structures
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:846:31 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:880:45 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:882:47 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:889:42 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:891:39 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:904:37 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:1027:39 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:1043:39 • curly_braces_in_flow_control_structures
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:1105:29 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:1124:60 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:1255:19 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:1267:19 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:1317:39 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:1333:39 • curly_braces_in_flow_control_structures
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:1438:41 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:1517:37 • curly_braces_in_flow_control_structures
+   info • Use interpolation to compose strings and values • lib/screens/care.dart:1670:40 • prefer_interpolation_to_compose_strings
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/care.dart:1672:40 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/screens/care.dart:1713:25 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/care.dart:1713:31 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/screens/extras.dart:160:39 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps • lib/screens/extras.dart:163:59 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/screens/extras.dart:237:35 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/extras.dart:399:39 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/extras.dart:523:37 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/extras.dart:625:51 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/extras.dart:660:35 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/home.dart:76:52 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/screens/home.dart:227:21 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/home.dart:241:43 • deprecated_member_use
+   info • Use interpolation to compose strings and values • lib/screens/home.dart:315:26 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/home.dart:392:35 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/home.dart:438:19 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/insights.dart:253:5 • curly_braces_in_flow_control_structures
+   info • Use interpolation to compose strings and values • lib/screens/insights.dart:281:18 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/insights.dart:358:33 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/routines.dart:307:35 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/routines.dart:396:33 • curly_braces_in_flow_control_structures
+   info • The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/screens/tools.dart:2:8 • unnecessary_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/tools.dart:349:61 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/screens/tools.dart:504:35 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/tools.dart:642:45 • deprecated_member_use
+   info • Use interpolation to compose strings and values • lib/screens/tools.dart:742:33 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/tools.dart:750:33 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/tools.dart:760:35 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/tools.dart:779:31 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/tools.dart:938:45 • curly_braces_in_flow_control_structures
+   info • Use interpolation to compose strings and values • lib/screens/tools.dart:1080:33 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/tools.dart:1137:52 • curly_braces_in_flow_control_structures
+   info • Use 'const' with the constructor to improve performance • lib/sheets.dart:22:23 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/sheets.dart:23:30 • prefer_const_constructors
+   info • Statements in an if should be enclosed in a block • lib/state.dart:254:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:258:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:264:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:534:37 • curly_braces_in_flow_control_structures
+   info • Unnecessary braces in a string interpolation • lib/theme.dart:250:48 • unnecessary_brace_in_string_interps
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/theme.dart:321:33 • deprecated_member_use
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • test/date_pickers_test.dart:2:8 • unnecessary_import
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • test/dialog_features_test.dart:2:8 • unnecessary_import
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • test/expanded_features_test.dart:3:8 • unnecessary_import
+   info • Use 'const' for final variables initialized to a constant value • test/preview_brand_splash.dart:16:5 • prefer_const_declarations
+   info • The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart' • test/preview_dialogs.dart:2:8 • unnecessary_import
+   info • Use 'const' for final variables initialized to a constant value • test/preview_dialogs.dart:31:7 • prefer_const_declarations
+   info • The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart' • test/preview_features.dart:2:8 • unnecessary_import
+   info • Use interpolation to compose strings and values • test/preview_features.dart:44:221 • prefer_interpolation_to_compose_strings
+   info • The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart' • test/preview_line_icons.dart:2:8 • unnecessary_import
+   info • Use 'const' for final variables initialized to a constant value • test/preview_line_icons.dart:51:7 • prefer_const_declarations
+   info • The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart' • test/preview_v17.dart:2:8 • unnecessary_import
+   info • Use 'const' for final variables initialized to a constant value • test/preview_v17.dart:51:7 • prefer_const_declarations
+
+93 issues found. (ran in 1.9s)

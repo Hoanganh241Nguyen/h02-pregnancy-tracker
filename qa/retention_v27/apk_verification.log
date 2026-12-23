@@ -1,0 +1,24 @@
+package: name='com.mitora.mama_journey' versionCode='18' versionName='2.7.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'21'
+targetSdkVersion:'35'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 1e389d43241db75640cbe35483aa089de25f7bc18a250d5c34e44c0c8701fbde
+        A: android:label(0x01010001)=@0x7f0d0027
+        A: android:name(0x01010003)="com.mitora.mama_journey.JourneyWidget" (Raw: "com.mitora.mama_journey.JourneyWidget")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+        E: intent-filter (line=73)
+          E: action (line=74)
+            A: android:name(0x01010003)="android.appwidget.action.APPWIDGET_UPDATE" (Raw: "android.appwidget.action.APPWIDGET_UPDATE")
+        E: meta-data (line=77)
+          A: android:name(0x01010003)="android.appwidget.provider" (Raw: "android.appwidget.provider")
+          A: android:resource(0x01010025)=@0x7f100000
+      E: receiver (line=81)
+bc5ac89642f0a30e4e15a4d0778dac8cb96a5a87604279fb93fb68ef0bfb622f  build/app/outputs/apk/release/app-release.apk

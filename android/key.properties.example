@@ -1,0 +1,6 @@
+# Copy to android/key.properties and fill in. Keep both this file's copy and
+# the .jks private: never commit, upload or share them.
+storePassword=<mật khẩu keystore>
+keyPassword=<mật khẩu khóa (thường giống storePassword)>
+keyAlias=upload
+storeFile=/Users/hoanganh/keystores/mama-journey-upload.jks

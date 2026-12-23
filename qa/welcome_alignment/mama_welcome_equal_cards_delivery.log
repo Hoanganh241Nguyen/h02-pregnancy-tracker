@@ -1,0 +1,13 @@
+00:00 +0: loading /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: (setUpAll)
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: all language codes unique, catalog coverage and legacy migration
+00:00 +1: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: search, preview separately, save, welcome back, resume and intro
+00:01 +2: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_first_run.dart: Render actual multilingual first run
+00:02 +3: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_first_run.dart: Render actual multilingual first run
+00:04 +4: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: welcome benefit cards share width, height and aligned art
+00:04 +5: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: ad slots appear only after load, keep footer stable
+00:04 +6: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: Spanish due-date method and custom calendar localized
+00:05 +7: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: existing profile bypasses new pages
+00:05 +8: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: all languages open the real dashboard and navigation
+00:09 +9: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/first_run_language_test.dart: (tearDownAll)
+00:09 +9: All tests passed!

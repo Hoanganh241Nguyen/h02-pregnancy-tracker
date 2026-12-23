@@ -1,0 +1,20 @@
+00:00 +0: loading /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/clay_polish_test.dart
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/clay_polish_test.dart: (setUpAll)
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/clay_polish_test.dart: three new distinct transparent clay artworks decode correctly
+00:00 +1: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/clay_polish_test.dart: paired tool tiles retain identical bounds in all 8 languages
+00:00 +2: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/clay_polish_test.dart: paired tool tiles retain identical bounds in all 8 languages
+00:00 +3: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/clay_polish_test.dart: paired tool tiles retain identical bounds in all 8 languages
+00:00 +4: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/clay_polish_test.dart: paired tool tiles retain identical bounds in all 8 languages
+00:00 +5: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/clay_polish_test.dart: paired tool tiles retain identical bounds in all 8 languages
+00:01 +6: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:01 +7: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:01 +8: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:02 +9: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: render actual Flutter due milestone, birth dialog and postpartum screens
+00:03 +10: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: render actual Flutter due milestone, birth dialog and postpartum screens
+00:03 +11: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: render actual Flutter due milestone, birth dialog and postpartum screens
+00:07 +12: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: render actual Flutter due milestone, birth dialog and postpartum screens
+00:08 +13: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: (tearDownAll)
+00:08 +13: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_qa.dart: (setUpAll)
+00:08 +13: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_qa.dart: render real tabs, all tools and shared forms
+00:27 +14: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_qa.dart: (tearDownAll)
+00:27 +14: All tests passed!

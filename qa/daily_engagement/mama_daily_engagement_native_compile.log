@@ -1,0 +1,7 @@
+mama_3d/mama_journey/android/app/src/main/kotlin/com/mitora/mama_journey/JourneyNotifications.kt:218:106: warning: 'constructor Builder(Context!)' is deprecated. Deprecated in Java
+        val builder = if (Build.VERSION.SDK_INT >= 26) Notification.Builder(c,channel) else Notification.Builder(c)
+                                                                                                         ^
+mama_3d/mama_journey/android/app/src/main/kotlin/com/mitora/mama_journey/MainActivity.kt:318:100: warning: 'constructor Builder(Context!)' is deprecated. Deprecated in Java
+        val builder=if(Build.VERSION.SDK_INT>=26)Notification.Builder(c,CHANNEL) else Notification.Builder(c)
+                                                                                                   ^
+Native Kotlin source compilation passed (no APK)

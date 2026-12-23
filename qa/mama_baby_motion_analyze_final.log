@@ -1,0 +1,32 @@
+Analyzing mama_journey...                                       
+
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:114:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:117:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:120:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:123:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:127:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:130:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:133:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:136:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:139:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:143:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:147:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:150:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:153:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:156:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/guide_data.dart:159:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/photo_store.dart:19:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/photo_store.dart:37:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/photo_store.dart:50:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/photo_store.dart:57:11 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/photo_store.dart:66:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/photo_store.dart:107:54 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:275:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:279:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:289:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:357:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:365:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:367:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/state.dart:641:37 • curly_braces_in_flow_control_structures
+
+28 issues found. (ran in 1.6s)

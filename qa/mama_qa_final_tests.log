@@ -1,0 +1,175 @@
+00:00 +0: loading /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: legacy profile, diary and bag are preserved with new features
+00:00 +1: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: daily check-in is date-keyed, editable, persisted and deletable
+00:00 +2: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: vitals edit replaces existing reading and persists
+00:00 +3: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: task and shopping CRUD independently persist
+00:00 +4: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: birth plan and article states persist and erase
+00:00 +5: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: appointment reminder calls bridge; edit and deletion cancel previous
+00:00 +6: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: guide has all 43 weeks, ten unique source-linked articles
+00:00 +7: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: daily check-in saves a real mood and symptom
+00:00 +8: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: daily check-in saves a real mood and symptom
+00:00 +9: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: daily check-in saves a real mood and symptom
+00:00 +10: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: daily check-in saves a real mood and symptom
+00:00 +11: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: daily check-in saves a real mood and symptom
+00:01 +12: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/expanded_features_test.dart: daily check-in saves a real mood and symptom
+00:01 +13: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: routine screen creates a repeat plan and checks it off
+00:01 +14: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: routine screen creates a repeat plan and checks it off
+00:01 +15: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: routine screen creates a repeat plan and checks it off
+00:01 +16: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: routine screen creates a repeat plan and checks it off
+00:01 +17: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: routine screen creates a repeat plan and checks it off
+00:01 +18: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: routine screen creates a repeat plan and checks it off
+00:02 +19: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: routine screen creates a repeat plan and checks it off
+00:02 +20: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: routine screen creates a repeat plan and checks it off
+00:02 +21: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/ui_audit_test.dart: UI compact VI / insights: top and scroll
+00:02 +22: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_features_test.dart: weight supports edit and retains id
+00:02 +23: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: health report filters 7 and 30 days and handles missing days at 320dp
+00:02 +24: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/routine_reports_test.dart: health report filters 7 and 30 days and handles missing days at 320dp
+00:02 +25: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_features_test.dart: new medical record saved, linked to journal
+00:02 +26: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/ui_audit_test.dart: UI compact VI / week: top and scroll
+00:02 +27: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_features_test.dart: expense editor saves amount and category
+00:02 +28: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_features_test.dart: expense editor saves amount and category
+00:02 +29: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_features_test.dart: expense editor saves amount and category
+00:02 +30: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_features_test.dart: expense editor saves amount and category
+00:02 +31: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_features_test.dart: expense editor saves amount and category
+00:02 +32: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:02 +33: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:02 +34: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:02 +35: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:03 +36: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:03 +37: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:03 +38: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:03 +39: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:03 +40: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:03 +41: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:03 +42: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/icon_layout_test.dart: quick capture has 9 unique actions and unique art
+00:03 +43: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +44: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +45: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +46: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +47: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +48: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +49: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +50: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +51: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +52: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +53: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:03 +54: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:04 +55: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:04 +56: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:04 +57: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:04 +58: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive diary / VI compact + keyboard
+00:04 +59: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +60: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +61: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +62: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +63: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +64: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +65: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +66: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +67: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +68: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: last period calculator previews date and cycle changes
+00:04 +69: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive appointment / EN compact + keyboard
+00:04 +70: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive appointment / EN compact + keyboard
+00:04 +71: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:04 +72: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:04 +73: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:04 +74: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:04 +75: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +76: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +77: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +78: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +79: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +80: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +81: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +82: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +83: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +84: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +85: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +86: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +87: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +88: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +89: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +90: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +91: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +92: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +93: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +94: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +95: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +96: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +97: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +98: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +99: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: custom date calendar respects bounds, month and confirm
+00:05 +100: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive expense / VI compact + keyboard
+00:05 +101: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive expense / VI compact + keyboard
+00:06 +102: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dialog_responsive_test.dart: responsive expense / VI compact + keyboard
+00:06 +103: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +104: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +105: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +106: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +107: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +108: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +109: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +110: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +111: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +112: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +113: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/date_pickers_test.dart: year and month shortcuts work on narrow screen; cancel is safe
+00:06 +114: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +115: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +116: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +117: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +118: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +119: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +120: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +121: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +122: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +123: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +124: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:06 +125: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +126: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +127: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +128: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +129: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +130: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +131: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +132: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +133: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +134: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +135: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +136: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +137: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +138: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +139: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +140: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +141: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +142: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +143: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +144: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +145: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +146: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:07 +147: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:08 +148: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:08 +149: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:08 +150: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-01 shell: all five actual tabs navigate and return
+00:08 +151: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: dialog cancel and barrier are safe, explicit deletion approves
+00:08 +152: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: dialog cancel and barrier are safe, explicit deletion approves
+00:08 +153: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: dialog cancel and barrier are safe, explicit deletion approves
+00:08 +154: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: dialog cancel and barrier are safe, explicit deletion approves
+00:08 +155: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: dialog cancel and barrier are safe, explicit deletion approves
+00:08 +156: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: dialog cancel and barrier are safe, explicit deletion approves
+00:08 +157: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: dialog cancel and barrier are safe, explicit deletion approves
+00:08 +158: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: dialog cancel and barrier are safe, explicit deletion approves
+00:08 +159: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/app_test.dart: onboarding appears for a new account
+00:09 +160: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/app_test.dart: onboarding appears for a new account
+00:09 +161: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/app_test.dart: onboarding appears for a new account
+00:09 +162: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-04 bag: reject empty, create baby item, tick, remove
+00:09 +163: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: record action opens editor after close and deletion requires consent
+00:09 +164: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/app_test.dart: dashboard and bottom navigation appear with profile
+00:09 +165: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/app_test.dart: dashboard and bottom navigation appear with profile
+00:10 +166: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: currency choice is applied only after confirmation inside editor
+00:10 +167: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: currency choice is applied only after confirmation inside editor
+00:10 +168: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-07 birth plan edits persist on reopen
+00:10 +169: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: settings language selection and erase cancellation
+00:10 +170: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/functional_journey_test.dart: QA-08 calendar navigation and journal search / empty state
+00:10 +171: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: journal changing a clean date does not prompt; dirty date does
+00:10 +172: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/mama_dialogs_test.dart: journal changing a clean date does not prompt; dirty date does
+00:11 +173: All tests passed!

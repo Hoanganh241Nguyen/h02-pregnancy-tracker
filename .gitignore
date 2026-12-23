@@ -1,0 +1,26 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.idea/
+*.iml
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+.DS_Store
+
+# Release signing secrets
+key.properties
+*.jks
+*.keystore
+
+# Build artifacts for release
+/release/
+*.apk
+*.aab
+*.ipa
+
+# Firebase config (contains API key)
+google-services.json
+GoogleService-Info.plist

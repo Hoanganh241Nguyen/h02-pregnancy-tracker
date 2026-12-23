@@ -1,0 +1,43 @@
+Analyzing 10 items...                                           
+
+   info • Statements in an if should be enclosed in a block • lib/main.dart:85:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/main.dart:126:52 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/calendar.dart:228:51 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/screens/calendar.dart:536:31 • curly_braces_in_flow_control_structures
+   info • Use 'const' with the constructor to improve performance • lib/screens/home.dart:225:21 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/home.dart:239:43 • deprecated_member_use
+   info • Use interpolation to compose strings and values • lib/screens/home.dart:322:26 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/home.dart:399:35 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/home.dart:466:19 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/insights.dart:490:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/insights.dart:671:25 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/insights.dart:692:25 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/insights.dart:768:17 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:109:19 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/postpartum.dart:109:33 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:111:19 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:177:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:179:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:850:21 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:944:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:946:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:1045:19 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:1059:19 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/postpartum.dart:1109:23 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps • lib/screens/postpartum.dart:1111:57 • use_build_context_synchronously
+   info • The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/screens/tools.dart:2:8 • unnecessary_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/tools.dart:391:61 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/screens/tools.dart:546:35 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/tools.dart:684:45 • deprecated_member_use
+   info • Use interpolation to compose strings and values • lib/screens/tools.dart:784:33 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/tools.dart:792:33 • prefer_interpolation_to_compose_strings
+   info • Use interpolation to compose strings and values • lib/screens/tools.dart:802:35 • prefer_interpolation_to_compose_strings
+   info • Statements in an if should be enclosed in a block • lib/screens/tools.dart:821:31 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/tools.dart:980:45 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/tools.dart:1225:52 • curly_braces_in_flow_control_structures
+   info • Use 'const' with the constructor to improve performance • lib/sheets.dart:24:23 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/sheets.dart:25:30 • prefer_const_constructors
+   info • Unnecessary braces in a string interpolation • lib/theme.dart:314:48 • unnecessary_brace_in_string_interps
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/theme.dart:504:33 • deprecated_member_use
+
+39 issues found. (ran in 13.9s)

@@ -1,0 +1,6 @@
+00:00 +0: loading /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_baby_stage_motion.dart
+00:00 +0: (setUpAll)
+00:00 +0: render a real 4.8-second weekly baby animation with rest
+hero rectangle: Rect.fromLTRB(124.0, 155.0, 266.0, 297.0)
+00:14 +1: (tearDownAll)
+00:14 +1: All tests passed!

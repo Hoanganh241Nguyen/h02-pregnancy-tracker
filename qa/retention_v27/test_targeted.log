@@ -1,0 +1,18 @@
+00:00 +0: loading /workspace/scratch/3bf329a93292/mama_journey/test/postpartum_test.dart
+00:00 +0: /workspace/scratch/3bf329a93292/mama_journey/test/postpartum_test.dart: (setUpAll)
+00:00 +1: /workspace/scratch/3bf329a93292/mama_journey/test/postpartum_test.dart: (setUpAll)
+00:00 +1: /workspace/scratch/3bf329a93292/mama_journey/test/retention_v27_test.dart: reminder invitation respects existing settings and dismiss survives restore
+00:00 +2: /workspace/scratch/3bf329a93292/mama_journey/test/postpartum_test.dart: due date is exact and one-shot; overdue never assumes birth
+00:00 +3: /workspace/scratch/3bf329a93292/mama_journey/test/postpartum_test.dart: due date is exact and one-shot; overdue never assumes birth
+00:00 +4: /workspace/scratch/3bf329a93292/mama_journey/test/postpartum_test.dart: due date is exact and one-shot; overdue never assumes birth
+00:00 +5: /workspace/scratch/3bf329a93292/mama_journey/test/retention_v27_test.dart: daily action opens actual check-in at accessible compact sizes
+00:00 +6: /workspace/scratch/3bf329a93292/mama_journey/test/retention_v27_test.dart: daily action opens actual check-in at accessible compact sizes
+00:00 +7: /workspace/scratch/3bf329a93292/mama_journey/test/retention_v27_test.dart: daily action opens actual check-in at accessible compact sizes
+00:00 +8: /workspace/scratch/3bf329a93292/mama_journey/test/retention_v27_test.dart: daily action opens actual check-in at accessible compact sizes
+00:01 +9: /workspace/scratch/3bf329a93292/mama_journey/test/preview_retention_v27.dart: render retention cards from actual Flutter screens
+00:02 +10: /workspace/scratch/3bf329a93292/mama_journey/test/preview_retention_v27.dart: render retention cards from actual Flutter screens
+00:03 +11: /workspace/scratch/3bf329a93292/mama_journey/test/preview_retention_v27.dart: render retention cards from actual Flutter screens
+00:04 +12: /workspace/scratch/3bf329a93292/mama_journey/test/preview_retention_v27.dart: render retention cards from actual Flutter screens
+00:05 +13: /workspace/scratch/3bf329a93292/mama_journey/test/postpartum_test.dart: all eight languages render postpartum tools on compact screen
+00:05 +14: /workspace/scratch/3bf329a93292/mama_journey/test/postpartum_test.dart: (tearDownAll)
+00:05 +14: All tests passed!

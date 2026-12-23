@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launch_pastel">#F3E3FC</color>
+    <color name="launch_forest">#E2ECDB</color>
+    <color name="launch_terracotta">#F9EBDE</color>
+    <color name="launch_tide">#DFEBF1</color>
+    <color name="launch_washi">#F3EBD9</color>
+</resources>

@@ -1,0 +1,13 @@
+00:00 +0: loading /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/notification_settings_test.dart
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/notification_settings_test.dart: (setUpAll)
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/notification_settings_test.dart: legacy defaults preserve appointment alerts but never opt into recurring alerts
+00:00 +1: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_notification_settings.dart: (setUpAll)
+00:00 +1: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/notification_settings_test.dart: daily and care rules persist, exclude completed days and clear when disabled
+00:00 +2: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_notification_settings.dart: render settings with and without a native slot
+00:00 +3: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_notification_settings.dart: render settings with and without a native slot
+00:01 +4: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_notification_settings.dart: render settings with and without a native slot
+00:01 +5: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_notification_settings.dart: render settings with and without a native slot
+00:02 +6: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_notification_settings.dart: render settings with and without a native slot
+00:02 +7: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_notification_settings.dart: render settings with and without a native slot
+00:02 +8: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_notification_settings.dart: (tearDownAll)
+00:02 +8: All tests passed!

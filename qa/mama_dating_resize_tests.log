@@ -1,0 +1,17 @@
+00:00 +0: loading /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dating_sheet_resize_test.dart
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dating_sheet_resize_test.dart: (setUpAll)
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dating_sheet_resize_test.dart: painted sheet edge interpolates in both directions; footer stays anchored
+00:00 +1: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dating_sheet_resize_test.dart: painted sheet edge interpolates in both directions; footer stays anchored
+00:00 +2: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dating_sheet_resize_test.dart: painted sheet edge interpolates in both directions; footer stays anchored
+00:00 +3: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/dating_sheet_resize_test.dart: painted sheet edge interpolates in both directions; footer stays anchored
+resize dueDate: 102.0 → 116.9 → 191.4 → 230.0 dp
+resize lastPeriod: 230.0 → 215.1 → 140.6 → 102.0 dp
+00:01 +4: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/onboarding_dialog_test.dart: one modal during onboarding dating and child back/cancel; english=false
+00:01 +5: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/onboarding_dialog_test.dart: one modal during onboarding dating and child back/cancel; english=false
+00:02 +6: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/onboarding_dialog_test.dart: one modal during onboarding dating and child back/cancel; english=false
+00:02 +7: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/onboarding_dialog_test.dart: one modal during onboarding dating and child back/cancel; english=false
+00:02 +8: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/onboarding_dialog_test.dart: one modal during onboarding dating and child back/cancel; english=false
+00:02 +9: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: enter known gestational age and save a calculated due date
+00:02 +10: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/onboarding_dialog_test.dart: one modal during onboarding dating and child back/cancel; english=true
+00:02 +11: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/pregnancy_dating_test.dart: editing profile keeps the selected dating method on save
+00:03 +12: All tests passed!

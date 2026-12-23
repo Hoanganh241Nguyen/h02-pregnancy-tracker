@@ -1,0 +1,84 @@
+# Tiêu đề và mô tả ngắn cho Google Play, 20 ngôn ngữ
+# Mã ngôn ngữ = mã trong Play Console (Store listing → Manage translations).
+# Đã kiểm tra: tiêu đề ≤ 30, mô tả ngắn ≤ 80 ký tự.
+# Ngoài vi và en: cần người bản ngữ đọc lại trước khi đăng.
+
+[vi] Tiếng Việt
+TITLE (29): Mamá: Theo dõi thai kỳ mẹ bầu
+SHORT (80): Tính tuần thai, ngày dự sinh, đếm cử động thai, cơn gò, lịch khám và theo dõi bé
+
+[en-US] English
+TITLE (30): Mamá: Pregnancy & Baby Tracker
+SHORT (76): Pregnancy week by week, due date, kick counter, contraction timer & baby log
+
+[es-ES] Español
+TITLE (30): Mamá: Embarazo semana a semana
+SHORT (77): Fecha de parto, contador de patadas, contracciones, citas y registro del bebé
+
+[pt-BR] Português
+TITLE (30): Mamá: Gravidez semana a semana
+SHORT (73): Data do parto, contador de chutes, contrações, consultas e diário do bebê
+
+[fr-FR] Français
+TITLE (28): Mamá: Suivi grossesse & bébé
+SHORT (75): Grossesse semaine par semaine, terme, mouvements du bébé, contractions, RDV
+
+[de-DE] Deutsch
+TITLE (28): Mamá: Schwangerschaft & Baby
+SHORT (74): SSW für SSW, Geburtstermin, Kindsbewegungen, Wehen-Timer und Baby-Tagebuch
+
+[it-IT] Italiano
+TITLE (26): Mamá: Gravidanza e neonato
+SHORT (77): Settimana per settimana, data del parto, movimenti, contrazioni e diario bebè
+
+[pl-PL] Polski
+TITLE (21): Mamá: Kalendarz ciąży
+SHORT (75): Ciąża tydzień po tygodniu, termin porodu, ruchy dziecka, skurcze i dziennik
+
+[ru-RU] Русский
+TITLE (29): Mamá: Беременность по неделям
+SHORT (78): Дата родов, счётчик шевелений, таймер схваток, визиты к врачу и дневник малыша
+
+[tr-TR] Türkçe
+TITLE (30): Mamá: Hamilelik Takibi & Bebek
+SHORT (79): Hafta hafta gebelik, doğum tarihi, tekme sayacı, kasılma ölçer ve bebek günlüğü
+
+[id] Bahasa Indonesia
+TITLE (24): Mamá: Kalender Kehamilan
+SHORT (77): Kehamilan per minggu, HPL, hitung tendangan, kontraksi, jadwal kontrol & bayi
+
+[ms] Bahasa Melayu
+TITLE (22): Mamá: Kehamilan & Bayi
+SHORT (75): Kehamilan mingguan, tarikh bersalin, kiraan tendangan, kontraksi & log bayi
+
+[fil] Filipino
+TITLE (23): Mamá: Pregnancy Tracker
+SHORT (78): Pagbubuntis linggo-linggo, due date, bilang ng sipa, contraction timer at baby
+
+[hi-IN] हिन्दी
+TITLE (29): Mamá: Pregnancy Tracker हिंदी
+SHORT (73): हर सप्ताह गर्भावस्था, डिलीवरी डेट, किक काउंटर, संकुचन टाइमर और शिशु डायरी
+
+[bn-BD] বাংলা
+TITLE (26): Mamá: গর্ভাবস্থা ট্র্যাকার
+SHORT (75): সপ্তাহ ধরে গর্ভাবস্থা, প্রসবের তারিখ, কিক কাউন্টার, সংকোচন টাইমার ও শিশু লগ
+
+[ur] اردو
+TITLE (23): Mamá: حمل ٹریکر اور بچہ
+SHORT (71): ہفتہ وار حمل، ڈلیوری کی تاریخ، کک کاؤنٹر، درد کا ٹائمر اور بچے کی ڈائری
+
+[ar] العربية
+TITLE (25): Mamá: متابعة الحمل والطفل
+SHORT (78): الحمل أسبوعًا بأسبوع، موعد الولادة، عدّ الركلات، مؤقت الانقباضات ويوميات الطفل
+
+[ja-JP] 日本語
+TITLE (16): Mamá: 妊娠・出産・育児記録
+SHORT (41): 妊娠週数、出産予定日、胎動カウント、陣痛タイマー、健診リマインダー、赤ちゃんの記録
+
+[ko-KR] 한국어
+TITLE (20): Mamá: 임신 주차별 & 육아 기록
+SHORT (47): 임신 주차별 정보, 출산 예정일, 태동 카운터, 진통 타이머, 진료 알림, 육아 기록
+
+[th] ไทย
+TITLE (24): Mamá: ติดตามการตั้งครรภ์
+SHORT (73): ตั้งครรภ์รายสัปดาห์ วันกำหนดคลอด นับลูกดิ้น จับเวลาการบีบตัว และบันทึกลูก

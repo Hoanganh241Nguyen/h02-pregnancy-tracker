@@ -1,0 +1,272 @@
+{
+  "parameterGroups": {
+    "Ads – công tắc tổng": {
+      "parameters": {
+        "ads_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Công tắc tổng: false tắt toàn bộ quảng cáo."
+        },
+        "ads_native_refresh_minutes": {
+          "defaultValue": {
+            "value": "55"
+          },
+          "valueType": "NUMBER",
+          "description": "Phút giữa 2 lần làm mới quảng cáo ở Cài đặt thông báo (15–60, ngoài khoảng dùng 55)."
+        }
+      }
+    },
+    "Ads – native_language": {
+      "parameters": {
+        "ads_native_language_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Màn chọn ngôn ngữ (lần đầu mở app)."
+        },
+        "ads_native_language_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Màn chọn ngôn ngữ (lần đầu mở app). Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_language_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Màn chọn ngôn ngữ (lần đầu mở app). Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_welcome": {
+      "parameters": {
+        "ads_native_welcome_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Màn chào mừng (lần đầu mở app)."
+        },
+        "ads_native_welcome_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Màn chào mừng (lần đầu mở app). Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_welcome_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Màn chào mừng (lần đầu mở app). Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_onboarding_2": {
+      "parameters": {
+        "ads_native_onboarding_2_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Giới thiệu trang 2: theo dõi."
+        },
+        "ads_native_onboarding_2_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Giới thiệu trang 2: theo dõi. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_onboarding_2_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Giới thiệu trang 2: theo dõi. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_onboarding_3": {
+      "parameters": {
+        "ads_native_onboarding_3_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Giới thiệu trang 3: kỷ niệm."
+        },
+        "ads_native_onboarding_3_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Giới thiệu trang 3: kỷ niệm. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_onboarding_3_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Giới thiệu trang 3: kỷ niệm. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_notification_settings": {
+      "parameters": {
+        "ads_native_notification_settings_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Cài đặt thông báo."
+        },
+        "ads_native_notification_settings_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Cài đặt thông báo. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_notification_settings_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Cài đặt thông báo. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_home": {
+      "parameters": {
+        "ads_native_home_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Trang chủ."
+        },
+        "ads_native_home_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Trang chủ. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_home_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Trang chủ. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_guide_list": {
+      "parameters": {
+        "ads_native_guide_list_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Danh sách bài viết (Kiến thức)."
+        },
+        "ads_native_guide_list_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Danh sách bài viết (Kiến thức). Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_guide_list_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Danh sách bài viết (Kiến thức). Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_article": {
+      "parameters": {
+        "ads_native_article_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Trong bài viết."
+        },
+        "ads_native_article_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Trong bài viết. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_article_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Trong bài viết. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_tools": {
+      "parameters": {
+        "ads_native_tools_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Tab Công cụ."
+        },
+        "ads_native_tools_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Tab Công cụ. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_tools_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Tab Công cụ. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    },
+    "Ads – native_calendar": {
+      "parameters": {
+        "ads_native_calendar_enabled": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "valueType": "BOOLEAN",
+          "description": "Bật/tắt quảng cáo: Tab Lịch."
+        },
+        "ads_native_calendar_unit_android": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit android cho Tab Lịch. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        },
+        "ads_native_calendar_unit_ios": {
+          "defaultValue": {
+            "value": ""
+          },
+          "valueType": "STRING",
+          "description": "Ad unit ios cho Tab Lịch. Để trống = dùng ID có sẵn trong app. Định dạng ca-app-pub-XXXXXXXXXXXXXXXX/NNNNNNNNNN."
+        }
+      }
+    }
+  }
+}

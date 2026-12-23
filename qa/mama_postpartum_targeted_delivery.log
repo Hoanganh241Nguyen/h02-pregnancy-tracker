@@ -1,0 +1,19 @@
+00:00 +0: loading /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: (setUpAll)
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due date is exact and one-shot; overdue never assumes birth
+00:00 +1: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: birth confirmation preserves history, stops active timers, persists and can correct
+00:00 +2: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: care log validation, persist edit, unit and delete
+00:00 +3: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: companion package guard
+00:00 +4: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:00 +5: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:00 +6: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:00 +7: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:02 +8: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:02 +9: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:02 +10: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:03 +11: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/postpartum_test.dart: due milestone one-shot, waiting keeps pregnancy, then explicit birth switches tabs
+00:03 +12: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: render actual Flutter due milestone, birth dialog and postpartum screens
+00:04 +13: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: render actual Flutter due milestone, birth dialog and postpartum screens
+00:04 +14: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: render actual Flutter due milestone, birth dialog and postpartum screens
+00:07 +15: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_postpartum.dart: (tearDownAll)
+00:07 +15: All tests passed!

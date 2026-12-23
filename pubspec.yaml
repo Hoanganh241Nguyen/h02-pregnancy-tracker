@@ -1,0 +1,78 @@
+name: mama_journey
+description: A private, offline pregnancy journal and tracker.
+publish_to: 'none'
+version: 2.7.1+19
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.3
+  shared_preferences: ^2.3.2
+  lottie: 3.3.1
+  firebase_core: ^5.3.0
+  firebase_analytics: ^13.2.0
+  firebase_crashlytics: ^6.2.0
+  firebase_remote_config: ^7.2.0
+  firebase_messaging: ^17.2.0
+  google_mobile_ads: ^9.3.0
+  url_launcher: ^6.3.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/baby.png
+    - assets/images/icons/
+    - assets/images/splash_icon.webp
+    - assets/images/themes/forest/icons/
+    - assets/images/themes/forest/baby_sizes/
+    - assets/images/themes/forest/splash_icon.webp
+    - assets/images/themes/terracotta/icons/
+    - assets/images/themes/terracotta/baby_sizes/
+    - assets/images/themes/terracotta/splash_icon.webp
+    - assets/images/themes/tide/icons/
+    - assets/images/themes/tide/baby_sizes/
+    - assets/images/themes/tide/splash_icon.webp
+    - assets/images/themes/washi/icons/
+    - assets/images/themes/washi/baby_sizes/
+    - assets/images/themes/washi/splash_icon.webp
+    - assets/images/baby_sizes/
+    - assets/images/app_icon.png
+    - assets/animations/mama_brand_intro.json
+    - assets/fonts/mplus_rounded/OFL.txt
+  fonts:
+    - family: MamaJourneyIcons
+      fonts:
+        - asset: assets/fonts/MamaJourneyIcons.ttf
+    - family: MamaJourneyIcons_forest
+      fonts:
+        - asset: assets/fonts/MamaJourneyIcons_forest.ttf
+    - family: MamaJourneyIcons_terracotta
+      fonts:
+        - asset: assets/fonts/MamaJourneyIcons_terracotta.ttf
+    - family: MamaJourneyIcons_tide
+      fonts:
+        - asset: assets/fonts/MamaJourneyIcons_tide.ttf
+    - family: MamaJourneyIcons_washi
+      fonts:
+        - asset: assets/fonts/MamaJourneyIcons_washi.ttf
+    # Rounded M+ (SIL OFL 1.1), Latin + Vietnamese subset. Missing glyphs
+    # (e.g. Hindi) fall back to the system font.
+    - family: MamaRounded
+      fonts:
+        - asset: assets/fonts/mplus_rounded/MPLUSRounded1c-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/mplus_rounded/MPLUSRounded1c-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/mplus_rounded/MPLUSRounded1c-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/mplus_rounded/MPLUSRounded1c-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/mplus_rounded/MPLUSRounded1c-Black.ttf
+          weight: 900

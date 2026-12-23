@@ -1,0 +1,14 @@
+00:00 +0: loading /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/weight_units_test.dart
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/weight_units_test.dart: (setUpAll)
+00:00 +0: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: (setUpAll)
+00:00 +1: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: (setUpAll)
+00:00 +2: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: (setUpAll)
+00:00 +3: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: (setUpAll)
+00:00 +3: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/weight_units_test.dart: draft toggling preserves underlying precision
+00:00 +4: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: render weight editor and converted history
+00:01 +5: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: render weight editor and converted history
+00:02 +6: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: render weight editor and converted history
+00:02 +7: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: render weight editor and converted history
+00:02 +8: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: render weight editor and converted history
+00:03 +9: /workspace/scratch/4675f347bb2b/mama_3d/mama_journey/test/preview_weight_units.dart: (tearDownAll)
+00:03 +9: All tests passed!
